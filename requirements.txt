@@ -18,3 +18,4 @@ redis
 celery
 orjson
 pytest
+langchain-mistralai
